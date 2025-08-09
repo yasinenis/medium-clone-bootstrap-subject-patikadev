@@ -1,0 +1,62 @@
+.font-serif-regular {
+  font-family: "PT Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.bg-yellow {
+    background-color: #fdb614; 
+}
+
+.border-bottom-dark {
+    border-bottom: 1px solid #414141;
+}
+
+.siyah-button {
+    margin-left: 16px;
+}
+
+
+.profile-photo {
+    width: 25px;
+    height: 25px;
+}
+
+.profile-icon {
+    padding-left: 4px;
+}
+
+.aside-buttons > li {
+    margin-bottom: 10px;
+}
+
+.aside-bottom-butons > li {
+    border: transparent;
+}
+
+.btn-padding {
+    padding-right: 15px;
+    padding-left: 15px;
+}
+
+.btn-padding-2 {
+    padding-right: 8px;
+    padding-left: 8px;
+}
+
+.a-link {
+    text-decoration: none;
+    color: #414141;
+}
+
+.a-link-1 {
+    text-decoration: none;
+    color: green;
+}
+
+@media (max-width: 767px) {
+    .main-photo {
+    height: 0px;
+    width: 0px;
+    }
+}   
